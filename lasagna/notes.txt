@@ -1,0 +1,15 @@
+Variables
+
+let myFirstVariable = 1;
+myFirstVariable = 'Some string';
+myFirstVariable = new SomeComplexClass();
+
+variables that are defined with const can only be assigned once
+
+const my_first_constant = 10;
+
+function add(num1, num2) {
+    return num1 + num2;
+}
+
+add(1, 3);
